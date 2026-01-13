@@ -1,0 +1,7 @@
+<?php
+// Copy to config.php and adjust values for production deployments.
+$servername = '127.0.0.1';
+$username   = 'arco_user';
+$password   = 'change_me';
+$dbname     = 'arco_db';
+$port       = 3306;

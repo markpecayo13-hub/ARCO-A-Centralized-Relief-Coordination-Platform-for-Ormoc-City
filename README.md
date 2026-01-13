@@ -1,0 +1,1 @@
+Designing a digitalized platform aimed at improving relief aid coordination and resource distribution between the City Social Welfare and Development (CSWD) office and barangay official in Ormoc City.

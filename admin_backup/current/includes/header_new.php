@@ -1,0 +1,3 @@
+<?php
+// placeholder backup header
+?>
